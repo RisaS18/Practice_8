@@ -37,6 +37,8 @@
 /* Private typedef -----------------------------------------------------------*/
 /* USER CODE BEGIN PTD */
 
+// Practicing Git
+
 /* USER CODE END PTD */
 
 /* Private define ------------------------------------------------------------*/
