@@ -299,6 +299,7 @@ int main(void)
   Color_Demo_Setup();
 
   lv_scr_load(scr_menu);
+  printf("Testing branch\n");
 
 
   /* USER CODE END 2 */
